@@ -5,6 +5,10 @@ on:
     # 毎時7分・22分・37分・52分に起動
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-ranking.yml'
 
 permissions:
   contents: write
@@ -15,7 +19,8 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    # Playwright 1.55 supports Ubuntu 24.04; keep this pinned until upgrading.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
 
     steps:
@@ -38,9 +43,9 @@ jobs:
           let shouldRun = false;
           let reason = "";
 
-          if (process.env.EVENT_NAME === "workflow_dispatch") {
+          if (["workflow_dispatch", "push"].includes(process.env.EVENT_NAME)) {
             shouldRun = true;
-            reason = "Manual execution requested.";
+            reason = "Manual or workflow-change execution requested.";
           } else {
             try {
               const ranking = JSON.parse(
