@@ -1,42 +1,42 @@
 {
   "periodType": "monthly",
-  "periodStart": "2026-11-01T00:00:00+08:00",
-  "periodEnd": "2026-11-30T23:59:59+08:00",
-  "updatedAt": "2026-11-15T15:56:56+08:00",
+  "periodStart": "2026-12-01T00:00:00+08:00",
+  "periodEnd": "2026-12-31T23:59:59+08:00",
+  "updatedAt": "2026-12-08T08:56:44+08:00",
   "source": "https://search.dartslive.com/ph/shop/5c142ac9a5d39ea9fec1ae84bb28bd87/data",
   "displayMode": "current_month",
-  "currentMonth": "2026-11",
-  "displayMonth": "2026-11",
+  "currentMonth": "2026-12",
+  "displayMonth": "2026-12",
   "rankings": [
     {
       "rank": 1,
-      "player": "Johann",
-      "score": 557
+      "player": "EI@G.C",
+      "score": 888
     },
     {
       "rank": 2,
-      "player": "とし☆ふぁいてぃ",
-      "score": 498
+      "player": "YUTA",
+      "score": 475
     },
     {
       "rank": 3,
-      "player": "Queen",
-      "score": 465
-    },
-    {
-      "rank": 4,
       "player": "KEISUKE",
-      "score": 428
+      "score": 463
     },
     {
       "rank": 4,
-      "player": "TRYO",
-      "score": 428
+      "player": "Queen",
+      "score": 425
+    },
+    {
+      "rank": 5,
+      "player": "NO NAME 0564",
+      "score": 399
     },
     {
       "rank": 6,
       "player": "ROSE",
-      "score": 222
+      "score": 363
     }
   ]
 }
