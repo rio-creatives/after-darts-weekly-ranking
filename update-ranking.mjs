@@ -585,6 +585,16 @@ function rankingsMatch(left, right) {
   });
 }
 
+function isConfirmedPreviousMonth(previousRanking, currentMonth) {
+  const expectedMonth = getMonth(new Date(currentMonth.start.getTime() - 1000));
+  const finalizedAt = Date.parse(previousRanking.finalizedAt);
+  return (
+    previousRanking.key === expectedMonth.key &&
+    Number.isFinite(finalizedAt) &&
+    finalizedAt >= currentMonth.start.getTime()
+  );
+}
+
 function getTopThree(monthRanking) {
   return [...(monthRanking?.rankings ?? [])]
     .sort((a, b) => Number(a.rank) - Number(b.rank))
@@ -673,6 +683,10 @@ async function main() {
   const currentRanking = history.months[month.key];
   let ranking;
 
+  if (fetchFailed && !hasRankings(currentRanking)) {
+    throw new Error("Ranking source unavailable and no verified current-month scores; keeping the published snapshot.");
+  }
+
   if (hasRankings(currentRanking)) {
     ranking = {
       periodType: "monthly",
@@ -685,12 +699,12 @@ async function main() {
       displayMonth: month.key,
       rankings: currentRanking.rankings,
     };
-  } else if (hasRankings(previousRanking)) {
+  } else if (hasRankings(previousRanking) && isConfirmedPreviousMonth(previousRanking, month)) {
     ranking = {
       periodType: "monthly",
       periodStart: previousRanking.periodStart,
       periodEnd: previousRanking.periodEnd,
-      updatedAt: verifiedCheck ? attemptedAt : previousRanking.updatedAt,
+      updatedAt: previousRanking.finalizedAt,
       source: history.source || source,
       displayMode: "previous_month_final",
       currentMonth: month.key,
