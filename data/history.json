@@ -6,7 +6,7 @@
       "players": {}
     }
   },
-  "lastSuccessfulCheckAt": "2026-12-09T19:56:45+08:00",
+  "lastSuccessfulCheckAt": "2026-12-10T10:53:46+08:00",
   "source": "https://search.dartslive.com/ph/shop/5c142ac9a5d39ea9fec1ae84bb28bd87/data",
   "months": {
     "2026-07": {
@@ -377,7 +377,7 @@
     "2026-12": {
       "periodStart": "2026-12-01T00:00:00+08:00",
       "periodEnd": "2026-12-31T23:59:59+08:00",
-      "updatedAt": "2026-12-09T19:56:45+08:00",
+      "updatedAt": "2026-12-10T10:53:46+08:00",
       "rankings": [
         {
           "rank": 1,
@@ -391,31 +391,36 @@
         },
         {
           "rank": 3,
+          "player": "Deigo-MMRJ",
+          "score": 568
+        },
+        {
+          "rank": 4,
           "player": "YUTA",
           "score": 475
         },
         {
-          "rank": 4,
+          "rank": 5,
           "player": "KEISUKE",
-          "score": 463
+          "score": 472
         },
         {
-          "rank": 5,
+          "rank": 6,
           "player": "Queen",
           "score": 425
         },
         {
-          "rank": 6,
+          "rank": 7,
           "player": "NO NAME 0564",
           "score": 399
         },
         {
-          "rank": 7,
+          "rank": 8,
           "player": "Hanoi",
           "score": 394
         },
         {
-          "rank": 8,
+          "rank": 9,
           "player": "ROSE",
           "score": 363
         }
