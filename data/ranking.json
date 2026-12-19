@@ -2,7 +2,7 @@
   "periodType": "monthly",
   "periodStart": "2026-12-01T00:00:00+08:00",
   "periodEnd": "2026-12-31T23:59:59+08:00",
-  "updatedAt": "2026-12-20T02:56:09+08:00",
+  "updatedAt": "2026-12-20T06:01:51+08:00",
   "source": "https://search.dartslive.com/ph/shop/5c142ac9a5d39ea9fec1ae84bb28bd87/data",
   "displayMode": "current_month",
   "currentMonth": "2026-12",
@@ -30,13 +30,13 @@
     },
     {
       "rank": 5,
-      "player": "YUTA",
-      "score": 475
+      "player": "KEISUKE",
+      "score": 500
     },
     {
       "rank": 6,
-      "player": "KEISUKE",
-      "score": 472
+      "player": "YUTA",
+      "score": 475
     },
     {
       "rank": 7,
