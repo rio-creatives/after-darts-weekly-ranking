@@ -1,0 +1,54 @@
+{
+  "snapshotDate": "2026-12-22",
+  "month": "2026-12",
+  "stage": "final_stretch",
+  "daysRemaining": 9,
+  "dataUpdatedAt": "2026-12-22T09:51:03+08:00",
+  "rankings": [
+    {
+      "rank": 1,
+      "player": "EI@G.C",
+      "score": 969
+    },
+    {
+      "rank": 2,
+      "player": "NATSUKI",
+      "score": 743
+    },
+    {
+      "rank": 3,
+      "player": "NO NAME 0564",
+      "score": 584
+    },
+    {
+      "rank": 4,
+      "player": "Deigo-MMRJ",
+      "score": 568
+    },
+    {
+      "rank": 5,
+      "player": "KEISUKE",
+      "score": 500
+    },
+    {
+      "rank": 6,
+      "player": "YUTA",
+      "score": 475
+    },
+    {
+      "rank": 7,
+      "player": "Queen",
+      "score": 430
+    },
+    {
+      "rank": 8,
+      "player": "Hanoi",
+      "score": 394
+    },
+    {
+      "rank": 9,
+      "player": "ROSE",
+      "score": 363
+    }
+  ]
+}
